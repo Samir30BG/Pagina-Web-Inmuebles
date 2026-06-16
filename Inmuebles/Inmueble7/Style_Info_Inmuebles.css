@@ -1,0 +1,223 @@
+body {
+    font-family: 'Arial', sans-serif;
+    /* Fondo con degradado de azul a verde */
+    background: linear-gradient(135deg, rgba(87, 203, 209, 0.2), rgba(103, 225, 160, 0.2));
+    /* Ajusta la opacidad de los colores ajustando el valor del cuarto parámetro (0.2 en este caso) */
+    /* Puedes cambiar los valores de rgba para ajustar la tonalidad de los colores */
+}
+
+/* Estilos para el header */
+header {
+    background: linear-gradient(135deg, #57CBD1, #67E1A0); /* Degradado de azul a verde */
+    padding: 20px 0;
+}
+
+/* Estilos para el contenedor del recuadro */
+.nav-container {
+    display: inline-block;
+    border: 2px solid transparent; /* Borde transparente inicialmente */
+    border-radius: 10px;
+    transition: all 0.3s ease; /* Transición suave de todos los estilos */
+}
+
+/* Estilos para los botones dentro de los contenedores */
+.nav-container a {
+    display: inline-block;
+    padding: 20px 40px; /* Ajusta el padding para el tamaño de los botones */
+    font-size: 24px; /* Tamaño de la fuente dentro de los botones */
+    font-family: 'Arial', sans-serif; /* Cambia la fuente de letra por Arial o cualquier otra fuente ancha */
+}
+
+/* Efecto de aumento de tamaño al pasar el mouse por encima */
+.nav-container:hover {
+    transform: scale(1.1); /* Aumenta el tamaño al 110% */
+    border-color: #A014F1; /* Cambia el color del borde al pasar el mouse */
+}
+
+/* Resto de tus estilos para los botones */
+/* Estilos para el texto del logo */
+.logo {
+    font-size: 36px; /* Tamaño del texto del logo */
+    font-weight: bold; /* Texto en negrita */
+    font-family: 'Arial', sans-serif; /* Fuente de letra */
+    color: #000; /* Color del texto */
+    text-transform: uppercase; /* Transforma el texto a mayúsculas */
+    margin-right: 20px; /* Espacio entre el logo y el menú de navegación */
+}
+
+.caja {
+    width: 940px;
+    position: relative;
+    margin: 0 auto;
+}
+
+nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center; /* Centra los elementos horizontalmente */
+}
+
+nav ul li {
+    display: inline-block; /* Cambia a mostrar en línea para mantenerlos en la misma línea */
+    margin-right: 20px; /* Ajusta el espaciado entre los elementos según sea necesario */
+}
+
+nav ul li:last-child {
+    margin-right: 0; /* Elimina el margen derecho del último elemento */
+}
+
+nav ul li a {
+    text-transform: uppercase;
+    color: black;
+    font-weight: bold;
+    font-size: 24px; /* Ajusta el tamaño de la fuente según tus preferencias */
+    text-decoration: none;
+    padding: 10px 20px; /* Ajusta el padding para aumentar el área de clic */
+}
+
+/* Estilos específicos para esta página */
+.contenido-inmueble {
+    text-align: center; /* Centra todos los elementos dentro de la sección */
+}
+
+.contenido-inmueble .caja {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.contenido-inmueble .imagen-contenedor {
+    position: relative;
+    display: inline-block;
+}
+
+.contenido-inmueble .boton-anterior,
+.contenido-inmueble .boton-siguiente {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.contenido-inmueble .boton-anterior {
+    left: 10px;
+}
+
+.contenido-inmueble .boton-siguiente {
+    right: 10px;
+}
+
+.contenido-inmueble .imagen-inmueble img {
+    max-width: 100%;
+    max-height: 400px; /* Altura máxima deseada */
+    width: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.contenido-inmueble h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.contenido-inmueble p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.contenido-inmueble .ubicacion-inmueble h3,
+.contenido-inmueble .video-inmueble h3 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.contenido-inmueble .mapa {
+    margin-bottom: 20px;
+}
+
+.contenido-inmueble .video-inmueble .video {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%; /* 16:9 aspect ratio */
+}
+
+.contenido-inmueble .video-inmueble .video iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/*Contactar Sección*/
+.contactar-seccion {
+    background-color: #f9f9f9;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.contactar-seccion .caja {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contactar-seccion p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.contactar-seccion .boton-contactar {
+    display: inline-block;
+    background-color: #57CBD1;
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.contactar-seccion .boton-contactar:hover {
+    background-color: #67E1A0;
+}
+
+/* Estilos para el footer */
+footer {
+    background: linear-gradient(to bottom, rgba(103, 225, 160, 0.2), rgba(87, 203, 209, 0.2));
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer img {
+    width: 150px;
+    height: auto;
+}
+
+footer p {
+    font-size: 14px;
+    color: #333;
+    margin-top: 10px;
+}

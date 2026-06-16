@@ -1,0 +1,198 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, rgba(87, 203, 209, 0.2), rgba(103, 225, 160, 0.2));
+}
+
+/* Estilos para el header */
+header {
+    background: linear-gradient(135deg, #57CBD1, #67E1A0);
+    padding: 20px 0;
+}
+
+/* Estilos para el contenedor del recuadro */
+.nav-container {
+    display: inline-block;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Estilos para los botones dentro de los contenedores */
+.nav-container a {
+    display: inline-block;
+    padding: 20px 40px;
+    font-size: 24px;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Efecto de aumento de tamaño al pasar el mouse por encima */
+.nav-container:hover {
+    transform: scale(1.1);
+    border-color: #A014F1;
+}
+
+/* Estilos para el texto del logo */
+.logo {
+    font-size: 36px;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    color: #000;
+    text-transform: uppercase;
+    margin-right: 20px;
+}
+
+.caja {
+    width: 100%;
+    max-width: 940px;
+    position: relative;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav ul li:last-child {
+    margin-right: 0;
+}
+
+nav ul li a {
+    text-transform: uppercase;
+    color: black;
+    font-weight: bold;
+    font-size: 24px;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+/* Estilos para redes sociales */
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.redes-sociales a {
+    margin: 10px;
+}
+
+.redes-sociales img {
+    width: 160px;
+    height: 160px;
+}
+
+/* Estilos para el botón de llamada */
+.boton-llamada {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.boton-llamada a {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 18px;
+    color: white;
+    background-color: #007BFF;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.boton-llamada a:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos para el footer */
+footer {
+    background: linear-gradient(to bottom, rgba(103, 225, 160, 0.2), rgba(87, 203, 209, 0.2));
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer img {
+    width: 150px;
+    height: auto;
+}
+
+footer p {
+    font-size: 14px;
+    color: #333;
+    margin-top: 10px;
+}
+
+/* Media Queries para dispositivos móviles */
+@media (max-width: 768px) {
+    .nav-container a {
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .caja {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    nav {
+        position: static;
+        transform: none;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    nav ul {
+        padding: 0;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .redes-sociales {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .redes-sociales a {
+        margin: 10px;
+    }
+
+    .redes-sociales img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .boton-llamada a {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    footer img {
+        width: 100px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}
